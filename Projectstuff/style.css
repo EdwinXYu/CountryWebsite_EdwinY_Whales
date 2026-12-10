@@ -50,3 +50,18 @@ body {
 }
 
 /* Body [Index.html] */
+
+/* Body [Culture.html] */
+.container{
+    display: flex;
+}
+
+.container div{
+    flex: 1;
+    margin: 10px;
+}
+
+#culI{
+    width: 100px;
+    height: 100px;
+}
