@@ -52,16 +52,17 @@ body {
 /* Body [Index.html] */
 
 /* Body [Culture.html] */
-.container{
+.CCon{
     display: flex;
 }
 
-.container div{
+.CCon div{
     flex: 1;
     margin: 10px;
 }
 
-#culI{
+.culI{
     width: 100px;
     height: 100px;
 }
+
