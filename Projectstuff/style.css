@@ -61,7 +61,7 @@ body {
 
 
 
-/* Body [Culture.html] */
+/* Body [Culture.html, and the rest of the photos now I guess] */
 .CCon{
     display: flex;
 }
@@ -79,4 +79,14 @@ body {
 
 .center{
     text-align: center;
+}
+
+.CCon:hover{
+    border-style: dashed;
+}
+
+.box{background-color: lightcyan;}
+
+*{
+    transition: 1s;
 }
